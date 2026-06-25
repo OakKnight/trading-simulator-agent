@@ -1,0 +1,32 @@
+# OS artifacts
+.DS_Store
+Thumbs.db
+# IDE directories
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Tools and local configurations
+.claude/
+AGENTS.md
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Node
+node_modules/
+
+# Environment
+.env
+.env.local
+
+# IDE (additional)
+*.swp
+*.swo

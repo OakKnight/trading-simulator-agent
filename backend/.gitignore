@@ -1,0 +1,18 @@
+# Python cache
+__pycache__/
+*.py[oc]
+
+# Python build artifacts
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Runtime uploads
+uploads/
+
+# Environment files
+.env
